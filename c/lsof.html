@@ -9,7 +9,7 @@
     <meta name="keywords" content="Linux,Command,命令大全,Linux命令手册,lsof,显示Linux系统当前已打开的所有文件列表 `lsof -p pid`">
     <title>lsof 命令，Linux lsof 命令详解：显示Linux系统当前已打开的所有文件列表 `lsof -p pid` -  Linux 命令搜索引擎</title>
     <link rel="shortcut icon" href="../img/favicon.ico">
-    <link rel="stylesheet" type="text/css" href="../css/index.css?v=1798635701076">
+    <link rel="stylesheet" type="text/css" href="../css/index.css?v=1798774531930">
     <script src="../js/dark-mode.min.js"></script>
     <script type="module" src="../js/github-corners.js"></script>
 </head>
@@ -518,8 +518,8 @@ events/1      7 root  cwd       DIR                8,2     4096          2 /
 </span></code><div onclick="copied(this)" data-code="lsof +D /path/to/directory
 " class="copied"><svg class="octicon-copy" aria-hidden="true" viewBox="0 0 16 16" fill="currentColor" height="12" width="12"><path fill-rule="evenodd" d="M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 010 1.5h-1.5a.25.25 0 00-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 00.25-.25v-1.5a.75.75 0 011.5 0v1.5A1.75 1.75 0 019.25 16h-7.5A1.75 1.75 0 010 14.25v-7.5z"></path><path fill-rule="evenodd" d="M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0114.25 11h-7.5A1.75 1.75 0 015 9.25v-7.5zm1.75-.25a.25.25 0 00-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 00.25-.25v-7.5a.25.25 0 00-.25-.25h-7.5z"></path></svg><svg class="octicon-check" aria-hidden="true" viewBox="0 0 16 16" fill="currentColor" height="12" width="12"><path fill-rule="evenodd" d="M13.78 4.22a.75.75 0 010 1.06l-7.25 7.25a.75.75 0 01-1.06 0L2.22 9.28a.75.75 0 011.06-1.06L6 10.94l6.72-6.72a.75.75 0 011.06 0z"></path></svg></div></pre>
 <p><strong>查看被删除但仍然被某个进程打开的文件：</strong></p>
-<pre><code class="code-highlight"><span class="code-line line-number" line="1">lsof -u +L1
-</span></code><div onclick="copied(this)" data-code="lsof -u +L1
+<pre><code class="code-highlight"><span class="code-line line-number" line="1">lsof +L1
+</span></code><div onclick="copied(this)" data-code="lsof +L1
 " class="copied"><svg class="octicon-copy" aria-hidden="true" viewBox="0 0 16 16" fill="currentColor" height="12" width="12"><path fill-rule="evenodd" d="M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 010 1.5h-1.5a.25.25 0 00-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 00.25-.25v-1.5a.75.75 0 011.5 0v1.5A1.75 1.75 0 019.25 16h-7.5A1.75 1.75 0 010 14.25v-7.5z"></path><path fill-rule="evenodd" d="M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0114.25 11h-7.5A1.75 1.75 0 015 9.25v-7.5zm1.75-.25a.25.25 0 00-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 00.25-.25v-7.5a.25.25 0 00-.25-.25h-7.5z"></path></svg><svg class="octicon-check" aria-hidden="true" viewBox="0 0 16 16" fill="currentColor" height="12" width="12"><path fill-rule="evenodd" d="M13.78 4.22a.75.75 0 010 1.06l-7.25 7.25a.75.75 0 01-1.06 0L2.22 9.28a.75.75 0 011.06-1.06L6 10.94l6.72-6.72a.75.75 0 011.06 0z"></path></svg></div></pre>
 <p><strong>查看某个文件系统上被打开的文件：</strong></p>
 <pre><code class="code-highlight"><span class="code-line line-number" line="1">lsof /mountpoint
@@ -612,6 +612,10 @@ function copied(target, str) {
     <sup>特别感谢：</sup>
   </div>
   <div class="ad">
+    <a href="https://metrix.bar/zh?ref=awesome-mac" target="_blank">
+      <img alt="Metrix.Bar" width="160" src="https://metrix.bar/media/awesome-mac/zh.png">
+      <b>Metrix.Bar，对 Codex 或 Claude Code 说「在菜单栏显示我仓库的 Star 数」。免费版可同时启用 3 款工具。结账时输入</a > <code>AWESOME-MAC</code> 享 <b>8 折</b>。</b>
+    </a>
     <a href="https://constly.com" target="_blank">
       <img alt="Constly" width="160" src="../img/constly.png">
       <b>Constly，所见即所得的 Markdown 编辑器,边写边渲染，只改动你编辑过的内容。免费使用，无需注册，支持 macOS、Windows 和 Linux。</b>
@@ -626,7 +630,7 @@ function copied(target, str) {
     </a>
   </div>
 </div>
-<script type="text/javascript" src="../js/dt.js?v=1798635701076"></script>
-<script type="text/javascript" src="../js/index.js?v=1798635701076"></script>
+<script type="text/javascript" src="../js/dt.js?v=1798774531930"></script>
+<script type="text/javascript" src="../js/index.js?v=1798774531930"></script>
 </body>
 </html>
